@@ -1,0 +1,5 @@
+{
+  "name": "Roblox Backdoor Scanner",
+  "description": "A static analysis tool to detect backdoors, viruses, and malicious code in Roblox places (.rbxlx), models (.rbxmx), and scripts (.lua).",
+  "requestFramePermissions": []
+}
